@@ -1,27 +1,41 @@
 # HTML Business Landing Page
 
-A clean and responsive static business website built with HTML and CSS.
+> Html Business Landing Page — sample project by Alan Teh (MyAlanteh)
 
-## Features
+## Overview
 
-- Responsive landing page
-- Hero section
-- Services section
-- Work/portfolio section
-- Pricing section
-- Contact call-to-action
-- Clean modern design
+Html Business Landing Page — sample project by Alan Teh (MyAlanteh). This repository is a **sample project** demonstrating practical HTML, CSS, JavaScript work by [Alan Teh — MyAlanteh](https://github.com/myalanteh).
 
-## Technologies
+## What is inside
 
-- HTML5
-- CSS3
-- Responsive Design
+| File / folder | Purpose |
+| --- | --- |
+| `LICENSE` | Licence |
+| `index.html` | Main page / entry point |
+| `style.css` | Styles |
 
-## How to Use
+## Tech stack
 
-Open `index.html` in your browser.
+`HTML`, `CSS`, `JavaScript`
 
-## Portfolio Use
+## Getting started
 
-This project is suitable for showing front-end layout, responsive design, and clean website structure skills.
+Open `index.html` in a browser — no build step required.
+
+## Notes
+
+- Sample/demonstration code: review and adapt before using it in production.
+- No warranty is provided. Third-party assets, plugins and trademarks belong to their respective owners.
+- Screenshots and live examples of related work: [myalanteh.site/services](https://myalanteh.site/services).
+
+## About the developer
+
+**Alan Teh — MyAlanteh** · WordPress · CRM · Automation · PHP · Cloudflare
+
+- Website: https://myalanteh.site
+- Custom work and quotes: https://myalanteh.site/services
+- Email: support@myalanteh.site
+
+## Licence
+
+All rights reserved by the author unless a `LICENSE` file in this repository states otherwise.
